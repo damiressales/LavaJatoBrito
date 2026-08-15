@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: rgb(247, 246, 246);
+}
+
+header{
+    background-color: #081a39;
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 90px;
+    box-shadow: 0px 0px 5px gray;
+    height: 80px;
+        .logo{
+            display: inline-block;
+            width: auto;
+            line-height: 0;
+            text-decoration: none;
+        }
+        img{
+            display: block;
+            max-width: 150px;
+            height: auto;
+        }
+}
+
+header nav ul{
+    margin-right: 150px;
+}
+
+header nav ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 25px;
+    margin-left: 10px;
+    a{
+        font-weight: 900;
+        font-size: 16px;
+        text-decoration: none;
+        color: #ffffff;
+        transition: all 0.5s;
+        }
+    a:hover{
+        color: rgba(222, 240, 255, 0.5);
+    }
+    .agenda{
+        background-color: #243e69;
+        padding: 10px;
+        border-radius: 15px ;
+        color: #ffffff;
+        border: 1px solid white;
+    }
+}
+
+main{
+    h1{
+        font-weight: 900;
+        text-align: center;
+        margin-top: 70px;
+        font-size: 60px;
+        color: black;
+        padding: 80px 0px 0px;
+    }
+    .descricao{
+        color: black;
+        text-align: center;
+        margin-top: 25px;
+        font-size: 20px;
+    }
+}
+
+.formulario{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #FFF;
+    border-radius: 15px;
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+.linha{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.grupo-input{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.grupo-input label{
+    font-weight: 900;
+    margin-bottom: 5px;
+    color: #333;
+}
+.grupo-input label i{
+    color: #114db4;
+    margin-right: 5px;
+}
+input, select{
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+.btn-confirmar{
+    width: 100%;
+    padding: 15px;
+    background-color: #0A1F44;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 900;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.3s ease;
+}
+.btn-confirmar:hover{
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(216, 216, 216, 0.175);
+    cursor: pointer;
+}
+
+footer{
+    background-color:#0A1F44;
+    .gridfooter{
+        display: grid;
+        grid-template-columns: repeat(4, 25%);
+        text-align: center;
+        .colunafooter{
+            .cardfooter{
+                color: #e1dede;
+                h2{
+                    font-weight: 900;
+                    font-size: 20px;
+                    margin-top: 25px;
+                    margin-bottom: 15px;
+                }
+                .pfooter{
+                    color: #cacaca;
+                    margin-bottom: 5px;
+                    font-size: 15px;
+                }
+                .pfooterS{
+                    color: #cacaca;
+                    margin-bottom: 25px;
+                }
+                .insta, .whats{
+                    font-size: 25px;
+                    text-decoration: none;
+                    color: white;
+                }
+                .insta{
+                    color: rgb(164, 47, 190);
+                    margin-right: 10px;
+                }
+                .whats{
+                    color: rgb(61, 164, 61);
+                    margin-left: 10px;
+                }
+            }
+        }
+    }
+    .rodape{
+    border-top: 1px solid #5959596a;
+    color: #cacaca;
+    text-align: center;
+    padding: 20px;
+    }
+}
+
+.menu{
+    display: none;
+}
+.mostrar{
+    display: block;
+}
+
+@media (max-width: 480px){
+.menu{
+    display: block;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 10px 15px;
+    color: rgb(255, 255, 255);
+    float: right;
+    margin-top: 30px;
+    margin-right: 40px;
+}
+
+header{
+    height: 100px;
+    padding: 0px;
+    width: 100%;
+    display: block;
+    background-color: #0A1F44;
+}
+
+header img{
+    float: left;
+}
+
+header nav{
+    width: 100%;
+    float: right;
+    margin-top: 20px;
+    background-color: #0A1F44;
+    display: none;
+}
+
+header nav ul{
+    margin: 0px;
+}
+
+header nav ul li {
+    display: block;
+}
+
+main{
+    h1{
+        font-size: 40px;
+    }
+}
+
+
+footer{
+    .gridfooter{
+        display: grid;
+        grid-template-columns: 100%;
+        text-align: center;
+        .colunafooter{
+            .cardfooter{
+                h2{
+                    font-size: 18px;
+                }
+                .pfooter{
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+     .rodape{
+        padding: 10px;
+     }
+}
+}
